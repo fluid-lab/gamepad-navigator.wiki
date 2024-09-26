@@ -1,5 +1,3 @@
-# Using Your Controller as a Mouse
-
 ## Introduction
 
 Although [it's a goal to add support](https://github.com/fluid-lab/gamepad-navigator/issues/139), the Gamepad Navigator doesn't currently support using your controller like a mouse.
