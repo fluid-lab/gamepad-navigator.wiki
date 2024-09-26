@@ -6,4 +6,4 @@ The wiki provides additional information, such as answers to common questions an
 
 ## FAQs
 
-1. [Can I use my controller like a mouse?][Using-Your-Controller-as-a-Mouse]
+1. [Can I use my controller like a mouse?][./Using-Your-Controller-as-a-Mouse]
